@@ -152,9 +152,7 @@ cat /home/jjameson/user.txt
 
 ![su jjameson and the user flag](screenshots/06-user-flag.png)
 
-**🚩 User flag:** `27a260fe3cba712cfdedb1c86d80442e`
 
----
 
 ## 8. Privilege Escalation — `sudo yum`
 
@@ -191,11 +189,7 @@ cat /root/root.txt
 
 Root shell obtained (`uid=0`):
 
-![root shell and the root flag](screenshots/07-root-flag.png)
 
-**🚩 Root flag:** `eec3d53292b1821868266858d7fa6f79`
-
----
 
 ## Captured Data
 
