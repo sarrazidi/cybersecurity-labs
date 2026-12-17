@@ -152,7 +152,7 @@ cat /home/jjameson/user.txt
 
 ![su jjameson and the user flag](screenshots/06-user-flag.png)
 
-**🚩 User flag:** `27a260fe3cba712cfdedb1c86d80442e`
+
 
 ---
 
@@ -193,7 +193,6 @@ Root shell obtained (`uid=0`):
 
 ![root shell and the root flag](screenshots/07-root-flag.png)
 
-**🚩 Root flag:** `eec3d53292b1821868266858d7fa6f79`
 
 ---
 
@@ -204,8 +203,7 @@ Root shell obtained (`uid=0`):
 | Joomla version | `3.7.0` (CVE-2017-8917) |
 | Joomla admin | `jonah` / `spiderman123` |
 | Reused config/system password | `nv5uz9r3ZEDzVjNu` |
-| User flag | `27a260fe3cba712cfdedb1c86d80442e` |
-| Root flag | `eec3d53292b1821868266858d7fa6f79` |
+
 
 ---
 
